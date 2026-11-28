@@ -6,7 +6,7 @@ An independently maintained, public research dataset of Canadian airport weather
 
 - [Station inventory](stations.csv) — ICAO identifiers, names and provinces/territories.
 - [Monthly data catalog](catalog.csv) — dates, download links, compressed sizes, checksums and coverage files.
-- [Annual dataset releases](https://github.com/Tervuqo/vector-research/releases) — download the individual monthly `.csv.gz` assets you need.
+- Download individual monthly `.csv.gz` files using the release URLs in the catalog.
 - [Methodology](METHODOLOGY.md)
 - [Data dictionary](DATA_DICTIONARY.md)
 
@@ -39,5 +39,3 @@ Use the catalog to identify the actual compressed filename for each month and ve
 - Transport Canada National Airports System: https://tc.canada.ca/en/corporate-services/transparency/corporate-management-reporting/transportation-canada-annual-reports/transportation-canada-2023/air-network
 
 Please cite IEM and VECTOR Research, the catalog revision and the months used. Consult upstream terms for component data. Airport names are contemporary reference labels and may differ from names at the date of an observation. Designed for research and education; current operational flight planning requires authoritative products.
-
-Application: https://vector.tervuqo.com

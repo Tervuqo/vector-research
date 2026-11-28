@@ -17,3 +17,9 @@ Special observations cluster around changing weather. A percentage of reports in
 ## Reproducibility
 
 Record the catalog commit and compressed file SHA-256 for every analysis. Calendar months undergoing collection or late-report reconciliation can receive revisions. Superseded release assets are removed after publication of the replacement to limit storage, so retain a local copy of any dataset used in a published study. Always read the catalog for current published coverage. Historical observations should remain attributed to IEM and its contributing providers.
+
+## Airport climate explorer
+
+The `climate/v1/` directory contains the airport inventory, available years, and one JSON file per UTC calendar year. Each month identifies its source release by SHA-256 and the final included UTC date. An airport entry gives its first and last archived timestamps, the number of distinct archived reports, reported temperature extrema in °C, and report counts in each flight category. Temperature extrema use available finite measurements as archived and can include reporting errors. An airport absent from a published month contributed zero archived reports. A missing month has no published summary.
+
+The explorer calculates each grouped percentage from that airport’s classified reports in the selected period. VFR and MVFR form one group, IFR and LIFR the other. Unknown reports count toward the total archived and are excluded from the percentage denominator. If no reports were classifiable, both percentages are unavailable. These are shares of reports, which include special observations during changing conditions. Reports from nearby airports are never included in an airport’s historical totals.
