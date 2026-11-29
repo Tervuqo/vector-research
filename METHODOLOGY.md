@@ -16,7 +16,7 @@ Special observations cluster around changing weather. A percentage of reports in
 
 ## Reproducibility
 
-Record the catalog commit and compressed file SHA-256 for every analysis. Calendar months undergoing collection or late-report reconciliation can receive revisions. Superseded release assets are removed after publication of the replacement to limit storage, so retain a local copy of any dataset used in a published study. Always read the catalog for current published coverage. Historical observations should remain attributed to IEM and its contributing providers.
+Record the catalog commit and compressed file SHA-256 for every analysis. Calendar months undergoing collection or late-report reconciliation can receive revisions. The collector keeps earlier digest-named releases when publishing a revision. Some revisions removed under the earlier retention policy are available only from saved copies. Keep an independent copy of the data used for a published study. Always read the catalog for current published coverage. Historical observations should remain attributed to IEM and its contributing providers.
 
 ## Airport climate explorer
 
